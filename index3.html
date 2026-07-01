@@ -1,0 +1,75 @@
+HTML
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prefeitura Municipal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container topo-governo">
+            <span>Portal Oficial do Município</span>
+            <button onclick="mudarContraste()">Alto Contraste</button>
+        </div>
+        
+        <nav class="container navbar">
+            <div class="logo">
+                <h1>Prefeitura<span>Municipal</span></h1>
+            </div>
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#noticias">Notícias</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#transparencia">Transparência</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <h2>Bem-vindo ao Portal do Cidadão</h2>
+            <p>Acesse serviços, notícias e canais de transparência do nosso município.</p>
+            <a href="#servicos" class="btn">Ver Serviços</a>
+        </div>
+    </section>
+
+    <section id="servicos" class="container secao">
+        <h2 class="titulo-secao">Serviços ao Cidadão</h2>
+        <div class="grid-servicos">
+            <div class="card">
+                <h3>IPTU 2026</h3>
+                <p>Emissão de guias, certidões e parcelamentos.</p>
+                <a href="#">Acessar</a>
+            </div>
+            <div class="card">
+                <h3>Nota Fiscal</h3>
+                <p>Emissão de Nota Fiscal de Serviços Eletrônica (NFS-e).</p>
+                <a href="#">Acessar</a>
+            </div>
+            <div class="card">
+                <h3>Portal da Transparência</h3>
+                <p>Gastos públicos, licitações e contratos.</p>
+                <a href="#">Acessar</a>
+            </div>
+            <div class="card">
+                <h3>Ouvidoria</h3>
+                <p>Faça sua reclamação, sugestão ou elogio.</p>
+                <a href="#">Acessar</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container rodape-conteudo">
+            <p>&copy; 2026 Prefeitura Municipal. Todos os direitos reservados.</p>
+            <p>Endereço: Av. Saul El Kind n300, Centro | Telefone: (43) 9 9919-2383</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
